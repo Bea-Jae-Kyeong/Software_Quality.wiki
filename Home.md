@@ -1,5 +1,6 @@
 Welcome to the Software_Quality wiki!
 
+Pass, Block, Fail
 
 ### 명세기반 기법
 ▶ 등가분할(Equivalence Partitioning)

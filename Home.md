@@ -12,6 +12,10 @@ Pass, Block, Fail
 
 
 ### 명세기반 기법
+
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FCWMU3%2FbtqNXcLD6Zg%2FnCcJ3SvbiEnQzbOSsuhgdk%2Fimg.png)
+
+
 ▶ 등가분할(Equivalence Partitioning)
 
 하나의 그룹으로 묶고, 대푯값을 테스트 케이스로 선정
@@ -51,6 +55,9 @@ Pass, Block, Fail
 결함 상황을 리스트로 열거해보고 테스트 케이스 활용
 
 ### 구조기반 기법
+
+![](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fbp04q2%2FbtqNWFOa75e%2FZuj2HKKMgoLGa2eqTUX4Ck%2Fimg.png)
+
 ▶ 구문 테스팅(Statement Testing)
 
 ▶ 결정 테스팅(Decision Testing)
